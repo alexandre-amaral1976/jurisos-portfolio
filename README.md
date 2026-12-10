@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./logo-horizontal-escuro.png">
+    <source media="(prefers-color-scheme: light)" srcset="./logo-horizontal-claro.png">
+    <img alt="JurisOS — Gestão Jurídica Inteligente" src="./logo-horizontal-claro.png" width="400">
+  </picture>
+</p>
+
 # JurisOS — Sistema de Gestão Jurídica
 
 **Portfólio de Análise de Negócios, Engenharia de Requisitos, Gestão de Projetos e Qualidade de Software**
